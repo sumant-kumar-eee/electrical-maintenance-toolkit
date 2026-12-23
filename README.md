@@ -24,6 +24,14 @@ Estimates the required copper cable size for a given load current, run length, a
 
 Calculates transformer loading percentage, full-load current on HV and LV sides, and the spare capacity available for additional load. Useful for checking whether a distribution transformer is overloaded or can accept a new load.
 
+### 4. 3-Phase Motor Current Calculator — `motor_current_calculator.py`
+
+Calculates the full load current (FLC) of a three-phase induction motor from its rated power (kW or HP), supply voltage, power factor, and efficiency. It also estimates direct-on-line (DOL) and star-delta starting currents. FLC is essential for selecting cables, starters, overload relays, and protective devices.
+
+Formula used:
+
+`I = P / (sqrt(3) x V x PF x efficiency)`
+
 ## How to Run
 
 Requires Python 3. No external packages are needed.
@@ -32,6 +40,7 @@ Requires Python 3. No external packages are needed.
 python power_factor_correction.py
 python cable_sizing.py
 python transformer_load.py
+python motor_current_calculator.py
 ```
 
 Each script prompts for inputs, or you can import its functions into your own code:
@@ -43,11 +52,10 @@ print(required_kvar(load_kw=100, pf_existing=0.75, pf_target=0.98))
 
 ## Why This Toolkit?
 
-In facility and plant maintenance, engineers repeatedly perform the same calculations — capacitor bank sizing, cable selection checks, and transformer loading. Automating them in simple, transparent scripts reduces manual errors and saves time, while keeping the formulas visible for learning.
+In facility and plant maintenance, engineers repeatedly perform the same calculations — capacitor bank sizing, cable selection checks, transformer loading, and motor full load current. Automating them in simple, transparent scripts reduces manual errors and saves time, while keeping the formulas visible for learning.
 
 ## Roadmap
 
-- Motor starting current and starter selection helper
 - Earthing resistance notes and calculation
 - Energy consumption and maximum-demand estimation
 - Unit conversions commonly used in electrical maintenance
