@@ -34,6 +34,12 @@ Estimates the required DG set rating (kVA) for a connected load, considering pow
 
 `Required kVA = (Connected kW x Demand factor / PF) x 1.25 x 1.20`
 
+### 6. Earthing Resistance Calculator — `earthing_resistance_calculator.py`
+
+Estimates the earth resistance of rod/pipe and plate electrodes from soil resistivity and electrode dimensions, and calculates how many electrodes in parallel are needed to achieve a target earth resistance (for example below 1 ohm for substations and lightning protection, below 5 ohms for general installations). Includes a reference table of typical soil resistivity values.
+
+`Rod electrode: R = (rho / (2 x pi x L)) x ln(4L / d)`
+
 ## How to Run
 
 Requires Python 3. No external packages are needed.
@@ -44,16 +50,17 @@ python cable_sizing.py
 python transformer_load.py
 python motor_current_calculator.py
 python dg_sizing_calculator.py
+python earthing_resistance_calculator.py
 ```
 
 ## Why This Toolkit?
 
-In facility and plant maintenance, engineers repeatedly perform the same calculations — capacitor bank sizing, cable selection, transformer loading, motor current, and DG sizing for backup power. Automating them in simple, transparent scripts reduces manual errors and saves time, while keeping the formulas visible for learning.
+In facility and plant maintenance, engineers repeatedly perform the same calculations — capacitor bank sizing, cable selection, transformer loading, motor current, DG sizing for backup power, and earthing design for safety. Automating them in simple, transparent scripts reduces manual errors and saves time, while keeping the formulas visible for learning.
 
 ## Roadmap
 
-- Earthing resistance notes and calculation
 - Energy consumption and maximum-demand estimation
+- Lux / lighting calculation for facility areas
 - Unit conversions commonly used in electrical maintenance
 
 ## About the Author
