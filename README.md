@@ -40,6 +40,14 @@ Estimates the earth resistance of rod/pipe and plate electrodes from soil resist
 
 `Rod electrode: R = (rho / (2 x pi x L)) x ln(4L / d)`
 
+### 7. Energy Consumption and Maximum-Demand Calculator — `energy_consumption_calculator.py`
+
+Estimates energy consumption (kWh) and estimated electricity cost for a load over a period, and calculates maximum demand in kW/kVA and load factor from connected load, demand factor, and power factor.
+
+`Energy (kWh) = Load (kW) x Hours per day x Days`
+
+`Maximum demand (kVA) = Connected kW x Demand factor / Power factor`
+
 ## How to Run
 
 Requires Python 3. No external packages are needed.
@@ -51,6 +59,7 @@ python transformer_load.py
 python motor_current_calculator.py
 python dg_sizing_calculator.py
 python earthing_resistance_calculator.py
+python energy_consumption_calculator.py
 ```
 
 ## Why This Toolkit?
@@ -59,7 +68,6 @@ In facility and plant maintenance, engineers repeatedly perform the same calcula
 
 ## Roadmap
 
-- Energy consumption and maximum-demand estimation
 - Lux / lighting calculation for facility areas
 - Unit conversions commonly used in electrical maintenance
 
