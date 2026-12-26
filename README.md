@@ -48,6 +48,12 @@ Estimates energy consumption (kWh) and estimated electricity cost for a load ove
 
 `Maximum demand (kVA) = Connected kW x Demand factor / Power factor`
 
+### 8. Voltage Drop Calculator — `voltage_drop_calculator.py`
+
+Calculates voltage drop (volts and percent) for single-phase and three-phase copper or aluminium cable runs from load current, one-way length, conductor size, power factor and conductor temperature, and estimates the conductor size needed to stay within a chosen drop limit (for example 3% for lighting, 5% for other circuits).
+
+`Three-phase: VD = sqrt(3) x I x L x (R cos phi + X sin phi)`
+
 ## How to Run
 
 Requires Python 3. No external packages are needed.
@@ -60,6 +66,7 @@ python motor_current_calculator.py
 python dg_sizing_calculator.py
 python earthing_resistance_calculator.py
 python energy_consumption_calculator.py
+python voltage_drop_calculator.py
 ```
 
 ## Why This Toolkit?
