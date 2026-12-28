@@ -54,6 +54,12 @@ Calculates voltage drop (volts and percent) for single-phase and three-phase cop
 
 `Three-phase: VD = sqrt(3) x I x L x (R cos phi + X sin phi)`
 
+### 9. Electrical Unit Converter — `electrical_unit_converter.py`
+
+Conversions used again and again in maintenance work: motor rating HP <-> kW, the kW / kVA / kVAR power triangle at a given power factor, and energy units kWh <-> MWh <-> MU (million units, where 1 unit = 1 kWh).
+
+`kVA = kW / PF` and `kVAR = kW x tan(acos(PF))`
+
 ## How to Run
 
 Requires Python 3. No external packages are needed.
@@ -67,6 +73,7 @@ python dg_sizing_calculator.py
 python earthing_resistance_calculator.py
 python energy_consumption_calculator.py
 python voltage_drop_calculator.py
+python electrical_unit_converter.py
 ```
 
 ## Why This Toolkit?
@@ -76,7 +83,6 @@ In facility and plant maintenance, engineers repeatedly perform the same calcula
 ## Roadmap
 
 - Lux / lighting calculation for facility areas
-- Unit conversions commonly used in electrical maintenance
 
 ## About the Author
 
