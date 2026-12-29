@@ -60,6 +60,12 @@ Conversions used again and again in maintenance work: motor rating HP <-> kW, th
 
 `kVA = kW / PF` and `kVAR = kW x tan(acos(PF))`
 
+### 10. Three-Phase Unbalance Calculator — `three_phase_unbalance_calculator.py`
+
+Calculates voltage and current unbalance percentage (NEMA definition: maximum deviation from average divided by average) from three line-to-line voltage and line current readings, with a plain-language assessment for motor operation. Unbalanced supply is a common hidden cause of motor heating and reduced life.
+
+`% unbalance = (maximum deviation from average / average) x 100`
+
 ## How to Run
 
 Requires Python 3. No external packages are needed.
@@ -74,6 +80,7 @@ python earthing_resistance_calculator.py
 python energy_consumption_calculator.py
 python voltage_drop_calculator.py
 python electrical_unit_converter.py
+python three_phase_unbalance_calculator.py
 ```
 
 ## Why This Toolkit?
