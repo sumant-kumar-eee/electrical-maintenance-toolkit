@@ -66,6 +66,12 @@ Calculates voltage and current unbalance percentage (NEMA definition: maximum de
 
 `% unbalance = (maximum deviation from average / average) x 100`
 
+### 11. Transformer Efficiency Calculator — `transformer_efficiency_calculator.py`
+
+Estimates transformer efficiency at any load from iron (core) loss and full-load copper loss, and finds the load fraction where efficiency is maximum (when copper loss equals iron loss). Useful for checking whether a transformer is running too lightly or too heavily loaded.
+
+`Efficiency (%) = Output / (Output + Iron loss + Copper loss) x 100`
+
 ## How to Run
 
 Requires Python 3. No external packages are needed.
@@ -81,6 +87,7 @@ python energy_consumption_calculator.py
 python voltage_drop_calculator.py
 python electrical_unit_converter.py
 python three_phase_unbalance_calculator.py
+python transformer_efficiency_calculator.py
 ```
 
 ## Why This Toolkit?
