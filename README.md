@@ -72,6 +72,12 @@ Estimates transformer efficiency at any load from iron (core) loss and full-load
 
 `Efficiency (%) = Output / (Output + Iron loss + Copper loss) x 100`
 
+### 12. Lux / Lighting Calculator — `lux_lighting_calculator.py`
+
+Estimates how many light fixtures an indoor area needs to reach a target illuminance (lux) using the lumen method with utilisation and maintenance factors, and estimates the average lux an existing installation will produce. Example: a 60 m² office at 400 lux with 4000-lumen LED panels needs 13 fixtures (about 416 lux).
+
+`Required lumens = (Target lux x Area) / (UF x MF)`
+
 ## How to Run
 
 Requires Python 3. No external packages are needed.
@@ -88,6 +94,7 @@ python voltage_drop_calculator.py
 python electrical_unit_converter.py
 python three_phase_unbalance_calculator.py
 python transformer_efficiency_calculator.py
+python lux_lighting_calculator.py
 ```
 
 ## Why This Toolkit?
@@ -96,7 +103,7 @@ In facility and plant maintenance, engineers repeatedly perform the same calcula
 
 ## Roadmap
 
-- Lux / lighting calculation for facility areas
+- Battery sizing / UPS runtime notes
 
 ## About the Author
 
