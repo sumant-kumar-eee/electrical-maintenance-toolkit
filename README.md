@@ -78,6 +78,12 @@ Estimates how many light fixtures an indoor area needs to reach a target illumin
 
 `Required lumens = (Target lux x Area) / (UF x MF)`
 
+### 13. UPS / Battery Sizing Calculator — `ups_battery_sizing_calculator.py`
+
+Estimates the battery capacity (Ah) a UPS or inverter needs to carry a load for a desired backup time, suggests the next standard battery size, estimates backup time from an existing battery bank, and gives a typical C/10 charging current. Accounts for inverter efficiency and depth of discharge (50% default for lead-acid). Example: an 800 W load for 2 hours on a 24 V bank needs about 157 Ah, so a 180 Ah battery (about 2.29 hours backup).
+
+`Required Ah = (Load W x Backup hours) / (Battery voltage x Efficiency x Depth of discharge)`
+
 ## How to Run
 
 Requires Python 3. No external packages are needed.
@@ -95,6 +101,7 @@ python electrical_unit_converter.py
 python three_phase_unbalance_calculator.py
 python transformer_efficiency_calculator.py
 python lux_lighting_calculator.py
+python ups_battery_sizing_calculator.py
 ```
 
 ## Why This Toolkit?
@@ -103,7 +110,7 @@ In facility and plant maintenance, engineers repeatedly perform the same calcula
 
 ## Roadmap
 
-- Battery sizing / UPS runtime notes
+- Motor starter selection notes
 
 ## About the Author
 
