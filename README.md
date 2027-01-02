@@ -84,6 +84,12 @@ Estimates the battery capacity (Ah) a UPS or inverter needs to carry a load for 
 
 `Required Ah = (Load W x Backup hours) / (Battery voltage x Efficiency x Depth of discharge)`
 
+### 14. CT Ratio Calculator — `ct_ratio_calculator.py`
+
+Selects a standard current-transformer (CT) ratio for a 3-phase load: full-load current, next standard primary rating (125% headroom rule), secondary current, CT loading percentage, meter multiplier, and the maximum secondary lead length that keeps burden within the CT rating. Example: a 200 kW, 415 V, PF 0.85 load (327.3 A) needs a 500/5 A CT running at 65.5% loading, giving 3.27 A secondary and a x100 meter multiplier.
+
+`Secondary current = Primary current x CT secondary / CT primary`
+
 ## How to Run
 
 Requires Python 3. No external packages are needed.
@@ -102,6 +108,8 @@ python three_phase_unbalance_calculator.py
 python transformer_efficiency_calculator.py
 python lux_lighting_calculator.py
 python ups_battery_sizing_calculator.py
+
+python ct_ratio_calculator.py
 ```
 
 ## Why This Toolkit?
